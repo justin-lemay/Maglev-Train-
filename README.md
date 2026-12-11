@@ -14,7 +14,7 @@ The bench prototype uses a custom electromagnet, ESP32-based feedback control, o
 
 | Physical test stand | Breadboard controller |
 | :---: | :---: |
-| <img src="media/single-point-levitation/test-stand-build.jpg" alt="3D-printed test stand with linear guide and electromagnet mount" width="270"> | <img src="media/electronics/breadboard-controller.jpg" alt="ESP32-based breadboard electromagnet controller" width="270"> |
+| <img src="media/single-point-levitation/test-stand-prototype.png" alt="Assembled single-point levitation prototype with its linear guide, electromagnet and breadboard controller" width="270"> | <img src="media/electronics/breadboard-controller.jpg" alt="ESP32-based breadboard electromagnet controller" width="270"> |
 
 **Watch the prototype in operation:** [Levitation demo 1](media/single-point-levitation/levitation-demo-01.mov) · [Levitation demo 2](media/single-point-levitation/levitation-demo-02.mov)
 

@@ -6,7 +6,8 @@ This folder is for documentation and evidence of the functioning single-point pr
 
 - [Breadboard controller](../../media/electronics/breadboard-controller.jpg)
 - [Test-stand CAD](../../media/single-point-levitation/test-stand-cad.jpg)
-- [Physical test stand](../../media/single-point-levitation/test-stand-build.jpg)
+- [Physical test stand](../../media/single-point-levitation/test-stand-prototype.png)
+- [Earlier test stand assembly](../../media/single-point-levitation/test-stand-build.jpg)
 
 ## Source files
 

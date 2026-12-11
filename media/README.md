@@ -7,7 +7,8 @@ Project photographs, renders and demonstration footage. Group media by prototype
 - [Hand-wound electromagnet prototypes](electromagnets/coil-prototypes.jpg)
 - [Breadboard controller](electronics/breadboard-controller.jpg)
 - [Test-stand CAD](single-point-levitation/test-stand-cad.jpg)
-- [Physical test stand](single-point-levitation/test-stand-build.jpg)
+- [Physical test stand](single-point-levitation/test-stand-prototype.png)
+- [Earlier test stand assembly](single-point-levitation/test-stand-build.jpg)
 
 ## Demonstration videos
 
