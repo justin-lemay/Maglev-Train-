@@ -72,9 +72,25 @@ Mechanical integration is being developed in SolidWorks. The test-stand designs 
 
 <img src="media/single-point-levitation/test-stand-cad.jpg" alt="CAD section view of the prototype electromagnet assembly" width="270">
 
-The full train body, electromagnet mounts, guideway and integrated electronics packaging are in development.
+### Current train design
 
-[Native SolidWorks train model](cad/train/train.SLDPRT) · [Single-point prototype CAD and STL files](cad/single-point-prototype/) · [Mechanical design files](cad/)
+The main train CAD model is `train.SLDPRT`. The body, suspension mounts, guideway and integrated electronics packaging are in development.
+
+<img src="media/train-design/train-isometric.png" alt="Isometric view of the current maglev train CAD model" width="720">
+
+| Side view | Front view |
+| :---: | :---: |
+| <img src="media/train-design/train-side.png" alt="Side view of the current train CAD model" width="420"> | <img src="media/train-design/train-front.png" alt="Front view of the current train CAD model" width="260"> |
+
+[Main SolidWorks train model](cad/train/train.SLDPRT) · [Single-point prototype CAD and STL files](cad/single-point-prototype/) · [Mechanical design files](cad/)
+
+## Power electronics and simulation
+
+The electrical design is progressing from a breadboard prototype to a custom KiCad motherboard. The current design files include the original schematic project, motherboard schematic and PCB layout, and an LTspice model of the electromagnet switching circuit.
+
+[KiCad motherboard and schematic projects](pcb/) · [LTspice electromagnet circuit](simulation/ltspice/electromagnet/)
+
+The PCB and simulation are development snapshots; fabrication and system-level validation are pending.
 
 ## Development roadmap
 
@@ -99,8 +115,8 @@ The full train body, electromagnet mounts, guideway and integrated electronics p
 | [cad/](cad/) | SolidWorks prototype assembly, parts, STL exports and train models |
 | [electronics/](electronics/) | Bill of materials and electrical design documentation |
 | [firmware/](firmware/) | ESP32 embedded feedback-control sketch |
-| [simulation/](simulation/) | LTspice circuit simulation notes |
-| [pcb/](pcb/) | Custom PCB development |
+| [simulation/](simulation/) | Electromagnet LTspice circuit and simulation notes |
+| [pcb/](pcb/) | KiCad schematic and motherboard layout |
 | [testing/](testing/) | Experiment procedures, calculations, reports and validation |
 | [media/](media/) | Prototype photos and demonstration videos |
 

@@ -15,3 +15,9 @@ Project photographs, renders and demonstration footage. Group media by prototype
 - [Single-point levitation — demo 2](single-point-levitation/levitation-demo-02.mov)
 
 Video-only exports of the supplied clips; audio and location metadata are omitted for public sharing.
+
+## Train CAD screenshots
+
+- [Isometric view](train-design/train-isometric.png)
+- [Side view](train-design/train-side.png)
+- [Front view](train-design/train-front.png)

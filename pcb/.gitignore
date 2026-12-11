@@ -1,0 +1,5 @@
+# Local KiCad settings, backups and editor history
+*.kicad_prl
+*.lck
+*-backups/
+.history/
