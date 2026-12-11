@@ -92,6 +92,14 @@ The electrical design is progressing from a breadboard prototype to a custom KiC
 
 [KiCad motherboard and schematic projects](pcb/) · [LTspice electromagnet circuit](simulation/ltspice/electromagnet/)
 
+### Electromagnet switching simulation
+
+![LTspice coil-current startup response and PWM signal](simulation/ltspice/electromagnet/results/coil-current-transient.png)
+
+At 20 kHz PWM and 10% duty cycle, the simulated coil current settles near 280 mA. The reported average is 280.26 mA, with approximately 7.5 mA peak-to-peak steady-state ripple.
+
+[Simulation results, waveform details and measurement](simulation/ltspice/electromagnet/#transient-simulation-results)
+
 The PCB and simulation are development snapshots; fabrication and system-level validation are pending.
 
 ## Development roadmap
