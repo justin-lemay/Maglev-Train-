@@ -1,6 +1,7 @@
 # Initial experiment
 
-# WARNING 
+# SAFETY
+
 - Perform testing on a clean, nonflammable surface.
 - Stop the test if measured coil-surface temperature reaches 60-70°C.
 - Stop immediatly if the thermocouple detatches, temperature rises unexpectedly quickly,
