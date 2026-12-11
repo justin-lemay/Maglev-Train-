@@ -183,4 +183,5 @@ add error bars to represent insturment resolution, distance uncertainty and temp
 - [Calculation PDFs](calculations/)
 - [Original data templates](templates/)
 - [Theoretical thermal data](models/thermal-theoretical.csv)
+- [Completed measurement and analysis spreadsheet exports](../electromagnet-characterization/data/)
 - [Later electromagnet characterization report](../electromagnet-characterization/electromagnet-characterization-report.pdf)

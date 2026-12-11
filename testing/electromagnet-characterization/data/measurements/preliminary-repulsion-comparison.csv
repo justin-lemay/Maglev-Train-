@@ -1,0 +1,4 @@
+Configuration,Turns,Gap(mm),Current(A),Force(gf),notes
+Full steel,600,4.0,0.80,-82.84,
+Air Core,600,4.0,0.80,3.17,
+Hybrid Core,600,4.0,0.80,7.00,

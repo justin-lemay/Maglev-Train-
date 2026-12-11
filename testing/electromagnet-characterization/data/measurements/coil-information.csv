@@ -1,0 +1,26 @@
+Parameter,Value,Units,Notes
+Core diameter,8,mm,1018 steel
+Core length,35,mm,
+Winding length,,mm,
+Wire gauge,,AWG,
+Total turns,,turns,
+measured resistance,,Ω,Cold
+Ambient temperature,,°C,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+final prototype,,,
+Parameter,Value,Units,Notes
+Core diameter,10,mm,1018 steel
+Core length,,mm,
+Winding length,,mm,
+Wire gauge,,AWG,
+Total turns,,turns,
+measured resistance,5.5,Ω,Cold
+Ambient temperature,23.2,°C,

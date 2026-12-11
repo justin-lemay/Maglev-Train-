@@ -2,7 +2,9 @@
 
 - [Characterization report (PDF)](electromagnet-characterization-report.pdf)
 
-Keep supporting raw measurements and plots with this experiment when available.
+## Supporting spreadsheet data
+
+- [Measurement and analysis datasets (CSV)](data/) — seven original spreadsheet exports covering coil information, preliminary repulsion tests, force trials, thermal tests and experimental/theoretical comparisons.
 
 ## Prototype photograph
 

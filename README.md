@@ -64,7 +64,7 @@ Key findings:
 - The 0.75 A and 1.0 A thermal tests reached the 70°C test cutoff; lower-current tests approached lower temperatures. These results do not establish continuous-operation limits.
 - The simplified analytical models captured the overall trends, while magnetic-circuit assumptions and measurement uncertainty limited quantitative agreement.
 
-[Read the full characterization report (PDF)](testing/electromagnet-characterization/electromagnet-characterization-report.pdf) · [Original experiments and calculations](testing/electromagnet_v1/)
+[Read the full characterization report (PDF)](testing/electromagnet-characterization/electromagnet-characterization-report.pdf) · [Experimental and analysis datasets (CSV)](testing/electromagnet-characterization/data/) · [Original experiments and calculations](testing/electromagnet_v1/)
 
 ## Mechanical development
 
