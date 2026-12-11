@@ -2,6 +2,5 @@
 
 Native CAD, exported geometry and mechanical documentation.
 
-- [Train CAD](train/) — work in progress.
-
-Track, test-stand and printable files will be added as available.
+- [Single-point prototype](single-point-prototype/) — SolidWorks parts, assembly and printable STL exports.
+- [Train CAD](train/) — train body design, work in progress.

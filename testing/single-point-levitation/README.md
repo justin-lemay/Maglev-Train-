@@ -8,6 +8,11 @@ This folder is for documentation and evidence of the functioning single-point pr
 - [Test-stand CAD](../../media/single-point-levitation/test-stand-cad.jpg)
 - [Physical test stand](../../media/single-point-levitation/test-stand-build.jpg)
 
+## Source files
+
+- [Prototype CAD and STL files](../../cad/single-point-prototype/)
+- [ESP32 feedback-control sketch](../../firmware/PID1/PID1.ino)
+
 ## Demonstrations
 
 - [Levitation demonstration 1](../../media/single-point-levitation/levitation-demo-01.mov)

@@ -20,7 +20,7 @@ The bench prototype uses a custom electromagnet, ESP32-based feedback control, o
 
 The prototype achieved levitation at an approximately 1.6 mm nominal air gap. This is a reported bench milestone; quantitative stability, disturbance-response and repeatability data are still to be documented.
 
-[Prototype documentation and supporting media](testing/single-point-levitation/)
+[Prototype documentation and supporting media](testing/single-point-levitation/) · [ESP32 PID firmware](firmware/PID1/PID1.ino)
 
 ## System architecture
 
@@ -74,7 +74,7 @@ Mechanical integration is being developed in SolidWorks. The test-stand designs 
 
 The full train body, electromagnet mounts, guideway and integrated electronics packaging are in development.
 
-[Native SolidWorks train model](cad/train/train.SLDPRT) · [Mechanical design files](cad/)
+[Native SolidWorks train model](cad/train/train.SLDPRT) · [Single-point prototype CAD and STL files](cad/single-point-prototype/) · [Mechanical design files](cad/)
 
 ## Development roadmap
 
@@ -96,9 +96,9 @@ The full train body, electromagnet mounts, guideway and integrated electronics p
 | Directory | Contents |
 | --- | --- |
 | [docs/](docs/) | Architecture history, design decisions, engineering notebook and concept drawings |
-| [cad/](cad/) | SolidWorks mechanical design and train model |
+| [cad/](cad/) | SolidWorks prototype assembly, parts, STL exports and train models |
 | [electronics/](electronics/) | Bill of materials and electrical design documentation |
-| [firmware/](firmware/) | ESP32 embedded control software (working source pending upload) |
+| [firmware/](firmware/) | ESP32 embedded feedback-control sketch |
 | [simulation/](simulation/) | LTspice circuit simulation notes |
 | [pcb/](pcb/) | Custom PCB development |
 | [testing/](testing/) | Experiment procedures, calculations, reports and validation |
