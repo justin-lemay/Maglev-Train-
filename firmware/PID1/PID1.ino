@@ -146,7 +146,7 @@ void loop() {
   float derivative = 0;
 
   if (dt > 0.005f && dt < 0.05f){
-      float derivative = (hall - previousADC)/ dt;
+      derivative = (hall - previousADC)/ dt;
   }
 
 
