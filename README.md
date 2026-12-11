@@ -64,7 +64,13 @@ Key findings:
 - The 0.75 A and 1.0 A thermal tests reached the 70°C test cutoff; lower-current tests approached lower temperatures. These results do not establish continuous-operation limits.
 - The simplified analytical models captured the overall trends, while magnetic-circuit assumptions and measurement uncertainty limited quantitative agreement.
 
-[Read the full characterization report (PDF)](testing/electromagnet-characterization/electromagnet-characterization-report.pdf) · [Experimental and analysis datasets (CSV)](testing/electromagnet-characterization/data/) · [Original experiments and calculations](testing/electromagnet_v1/)
+| Force vs. current | Force vs. air gap |
+| :---: | :---: |
+| <img src="testing/electromagnet-characterization/plots/force-vs-current.png" alt="Measured attractive force versus current at three air gaps" width="450"> | <img src="testing/electromagnet-characterization/plots/force-vs-air-gap.png" alt="Measured attractive force versus air gap at six currents" width="450"> |
+
+<img src="testing/electromagnet-characterization/plots/temperature-vs-time.png" alt="Measured electromagnet temperature over time at four applied currents" width="650">
+
+[All characterization graphs](testing/electromagnet-characterization/#experimental-graphs) · [Read the full characterization report (PDF)](testing/electromagnet-characterization/electromagnet-characterization-report.pdf) · [Experimental and analysis datasets (CSV)](testing/electromagnet-characterization/data/) · [Original experiments and calculations](testing/electromagnet_v1/)
 
 ## Mechanical development
 

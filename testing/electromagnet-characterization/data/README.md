@@ -27,3 +27,5 @@ Original CSV exports of the characterization spreadsheets, accompanying the [tec
 - The comparison and pivot sheets contain derived or aggregated results, not independent trials.
 
 The [initial experiment templates](../../electromagnet_v1/templates/) and [theoretical thermal dataset](../../electromagnet_v1/models/thermal-theoretical.csv) remain separate.
+
+[View accompanying experimental and analytical graphs](../#experimental-graphs).
