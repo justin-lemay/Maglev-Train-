@@ -12,6 +12,8 @@ This folder is for documentation and evidence of the functioning single-point pr
 
 - [Prototype CAD and STL files](../../cad/single-point-prototype/)
 - [ESP32 feedback-control sketch](../../firmware/PID1/PID1.ino)
+- [Breadboard schematic (PDF)](../../pcb/single-point-levitation/Single_point_levitation.pdf)
+- [Editable KiCad prototype project](../../pcb/single-point-levitation/)
 
 ## Demonstrations
 

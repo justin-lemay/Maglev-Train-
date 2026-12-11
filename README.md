@@ -20,7 +20,7 @@ The bench prototype uses a custom electromagnet, ESP32-based feedback control, o
 
 The prototype achieved levitation at an approximately 1.6 mm nominal air gap. This is a reported bench milestone; quantitative stability, disturbance-response and repeatability data are still to be documented.
 
-[Prototype documentation and supporting media](testing/single-point-levitation/) · [ESP32 PID firmware](firmware/PID1/PID1.ino)
+[Prototype documentation and supporting media](testing/single-point-levitation/) · [ESP32 PID firmware](firmware/PID1/PID1.ino) · [Prototype schematic (PDF)](pcb/single-point-levitation/Single_point_levitation.pdf)
 
 ## System architecture
 
@@ -86,7 +86,9 @@ The main train CAD model is `train.SLDPRT`. The body, suspension mounts, guidewa
 
 ## Power electronics and simulation
 
-The electrical design is progressing from a breadboard prototype to a custom KiCad motherboard. The current design files include the original schematic project, motherboard schematic and PCB layout, and an LTspice model of the electromagnet switching circuit.
+The electrical design is progressing from a breadboard prototype to a custom KiCad motherboard. The single-point levitation schematic documents the ESP32 DevKit, LM2596S buck converter, TC4427 gate driver, MOSFET switching circuit, INA219 current monitor and QRE1113 optical feedback sensor used in the prototype. The editable KiCad project includes the custom module symbols. Separate development files cover the motherboard schematic and PCB layout, and an LTspice model of the electromagnet switching circuit.
+
+[Single-point levitation schematic (PDF)](pcb/single-point-levitation/Single_point_levitation.pdf) · [Editable KiCad prototype project](pcb/single-point-levitation/)
 
 [KiCad motherboard and schematic projects](pcb/) · [LTspice electromagnet circuit](simulation/ltspice/electromagnet/)
 
@@ -116,7 +118,7 @@ The PCB and simulation are development snapshots; fabrication and system-level v
 | [electronics/](electronics/) | Bill of materials and electrical design documentation |
 | [firmware/](firmware/) | ESP32 embedded feedback-control sketch |
 | [simulation/](simulation/) | Electromagnet LTspice circuit and simulation notes |
-| [pcb/](pcb/) | KiCad schematic and motherboard layout |
+| [pcb/](pcb/) | Breadboard prototype schematic, custom KiCad symbols and motherboard layout |
 | [testing/](testing/) | Experiment procedures, calculations, reports and validation |
 | [media/](media/) | Prototype photos and demonstration videos |
 
