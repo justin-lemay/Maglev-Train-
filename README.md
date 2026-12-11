@@ -2,7 +2,7 @@
 
 **Design and development of a scaled, actively controlled electromagnetic suspension (EMS) train.**
 
-A personal electrical engineering project by **Justin Lemay**. The goal is to develop a scaled maglev vehicle through incremental prototyping, experimental validation, embedded control, custom power electronics, and mechanical design.
+A personal electrical engineering project by Justin Lemay. The goal is to develop a scaled maglev vehicle through incremental prototyping, experimental validation, embedded control, custom power electronics, and mechanical design.
 
 **Current milestone: single-point closed-loop levitation achieved.** Development is now moving toward an integrated four-point suspension system and a custom PCB.
 
@@ -18,7 +18,7 @@ The bench prototype uses a custom electromagnet, ESP32-based feedback control, o
 
 **Watch the prototype in operation:** [Levitation demo 1](media/single-point-levitation/levitation-demo-01.mov) · [Levitation demo 2](media/single-point-levitation/levitation-demo-02.mov)
 
-The prototype achieved levitation at an approximately **1.6 mm nominal air gap**. This is a reported bench milestone; quantitative stability, disturbance-response and repeatability data are still to be documented.
+The prototype achieved levitation at an approximately 1.6 mm nominal air gap. This is a reported bench milestone; quantitative stability, disturbance-response and repeatability data are still to be documented.
 
 [Prototype documentation and supporting media](testing/single-point-levitation/)
 
@@ -47,7 +47,7 @@ Several custom electromagnet configurations were built and evaluated. The projec
 
 ### Experimental results
 
-The 70-page **Technical Report 001 — Electromagnet Characterization** documents the analytical magnetic-force and thermal models, test apparatus, experimental measurements, discussion, and raw data.
+The 70-page Technical Report 001 — Electromagnet Characterization documents the analytical magnetic-force and thermal models, test apparatus, experimental measurements, discussion, and raw data.
 
 | Characterized electromagnet | Measured or documented value |
 | --- | ---: |
@@ -60,7 +60,7 @@ The 70-page **Technical Report 001 — Electromagnet Characterization** document
 
 Key findings:
 - Attractive force increased with current and decreased with air gap.
-- At 2 mm and 1.0 A, the three recorded total attractive-force magnitudes averaged approximately **443 gf (4.34 N)**, including permanent-magnet attraction in the characterization setup.
+- At 2 mm and 1.0 A, the three recorded total attractive-force magnitudes averaged approximately 443 gf (4.34 N), including permanent-magnet attraction in the characterization setup.
 - The 0.75 A and 1.0 A thermal tests reached the 70°C test cutoff; lower-current tests approached lower temperatures. These results do not establish continuous-operation limits.
 - The simplified analytical models captured the overall trends, while magnetic-circuit assumptions and measurement uncertainty limited quantitative agreement.
 
@@ -68,7 +68,7 @@ Key findings:
 
 ## Mechanical development
 
-Mechanical integration is being developed in **SolidWorks**. The test-stand designs and physical prototype provide a controlled environment for validating the electromagnet and suspension controller, before transferring the design into the train.
+Mechanical integration is being developed in SolidWorks. The test-stand designs and physical prototype provide a controlled environment for validating the electromagnet and suspension controller, before transferring the design into the train.
 
 <img src="media/single-point-levitation/test-stand-cad.jpg" alt="CAD section view of the prototype electromagnet assembly" width="270">
 
